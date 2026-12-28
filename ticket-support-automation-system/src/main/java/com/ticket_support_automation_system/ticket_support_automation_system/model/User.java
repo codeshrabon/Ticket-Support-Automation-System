@@ -77,7 +77,6 @@ public class User {
     private String userUpdatedBy;
 
 
-
     @CreatedDate
     private LocalDateTime userCreatedAt;
     @LastModifiedDate
